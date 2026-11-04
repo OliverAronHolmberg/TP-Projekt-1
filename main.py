@@ -9,9 +9,15 @@ __email__   = "oliveraron.holmberg@elev.ga.dbgy.se"
 import csv
 import curses
 import subprocess
-import locale
 from msvcrt import getwch
 
+import database
+import ui
+
+def mainLoop():
+    movies = database.loadData("Movies.csv")
+    while True:
+        ui.printList(movies)
 
 
-
+mainLoop()
