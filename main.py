@@ -16,8 +16,7 @@ import ui
 
 def mainLoop():
     movies = database.loadData("Movies.csv")
-    while True:
-        ui.printList(movies)
+    ui.printList(movies)
 
 
 mainLoop()

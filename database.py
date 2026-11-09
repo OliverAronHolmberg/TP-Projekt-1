@@ -27,19 +27,19 @@ def loadData(fileName):
                 company = row['company']
                 chron_year = row['chron_year']
                 release_year = row['release_year']
-                score = int(row['score'])
+                score = float(row['score'])
                 status = row['status']
 
-            movies.append({
-                "id" : id,
-                "title" : title,
-                "desc" : desc,
-                "company" : company,
-                "chron_year" : chron_year,
-                "release_year" : release_year,
-                "score" : score,
-                "status" : status
-            })
+                movies.append({
+                    "id" : id,
+                    "title" : title,
+                    "desc" : desc,
+                    "company" : company,
+                    "chron_year" : chron_year,
+                    "release_year" : release_year,
+                    "score" : score,
+                    "status" : status
+                })
     except:
         print(f"{fileName} failed to open")
 
