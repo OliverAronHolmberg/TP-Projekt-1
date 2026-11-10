@@ -18,14 +18,33 @@ def truncate(input, length=15):
         return input
 
 
+def formatNumbers(input, maxAmount):
+    if len(str(input)) == maxAmount:
+        return str(input)
+    else:
+        amount = maxAmount-len(str(input))
+        output = ""
+        for _ in range(amount):
+            output+="0"
+        output += str(input)
+        return output
+
 def printSelectedMovie(movies, selectedRow, mainWindow):
     mainWindow.clear()
     h, w = mainWindow.getmaxyx()
 
     start_y = max(0, h // 2 - len(movies) // 2)
 
+def selectMovie(movies, selectedRow, mainWindow):
+    mainWindow.clear()
+    h, w = mainWindow.getmaxyx()
 
-
+    if not movies:
+        mainWindow.addstr(0, 0, "No movies found")
+        mainWindow.refresh()
+        return
+    
+    
 
 def printList(movies, selectedRow, mainWindow):
     mainWindow.clear()
@@ -36,10 +55,20 @@ def printList(movies, selectedRow, mainWindow):
         mainWindow.refresh()
         return
 
-    start_y = max(0, h // 2 - len(movies) // 2)
     
+
+    header = "My Favorite Marvel Movies"
+    footer = "Up/Down - move, Enter - Select movie, "
+
+    mainWindow.addstr(0, max(0, (w - len(header)) // 2), header)
+    mainWindow.addstr(h - 1, max(0, (w - len(footer)) // 2), footer)
+
+    list_start_y = 2
+    list_end_y = h - 2
+
     for idx, movie in enumerate(movies):
-        movie_id = int(movie['id']) + 1
+        max_amount = len(str(len(movies)))
+        movie_id = formatNumbers((int(movie['id']) + 1), max_amount)
         title = truncate(movie['title'], 35)
         company = truncate(movie['company'], 15)
         score = movie['score']
@@ -51,10 +80,10 @@ def printList(movies, selectedRow, mainWindow):
             output_row = output_row[: max(0, w - 2)]
 
         x = max(0, w // 2 - len(output_row) // 2)
-        y = start_y + idx
+        y = list_start_y + idx
 
-        if y < 0 or y >= h:
-            continue
+        if y >= list_end_y:
+            break
 
         if x + len(output_row) > w:
             output_row = output_row[: max(0, w - x)]

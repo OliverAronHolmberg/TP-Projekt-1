@@ -40,6 +40,8 @@ def main(stdscr):
             currentRow = min(len(movies) - 1, currentRow + 1)
             if currentRow > len(movies):
                 currentRow = len(movies)
+        elif key == curses.KEY_ENTER:
+            ui.selectMovie(movies, currentRow, stdscr)
         elif key in (ord('q'), ord('Q')):
             break
 
