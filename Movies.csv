@@ -1,34 +1,33 @@
 id,title,desc,company,chron_year,release_year,score,status
-1,Captain America: The First Avenger,Steve Rogers blir Super Soldier under andra världskriget.,Marvel Studios,1942,2011,6.9,False
-2,Captain Marvel,Carol Danvers blir en av galaxens mäktigaste hjältar.,Marvel Studios,1995,2019,6.8,False
-3,Iron Man,Tony Stark bygger sin första dräkt och blir Iron Man.,Marvel Studios,2008,2008,7.9,False
-4,Iron Man 2,Tony Stark ställs inför försämrad hälsa och nya fiender.,Marvel Studios,2011,2010,6.9,False
-5,The Incredible Hulk,Bruce Banner söker ett botemedel mot sin förvandling.,Marvel Studios,2011,2008,6.6,False
-6,Thor,Den kaxiga gudomligheten Thor blir förvisad till jorden.,Marvel Studios,2011,2011,7.0,False
-7,The Avengers,Jordens mäktigaste hjältar samlas för att stoppa Loki.,Marvel Studios,2012,2012,8.0,False
-8,Iron Man 3,Tony Stark kämpar med PTSD och en ny fiende kallad Mandarin.,Marvel Studios,2012,2013,7.1,False
-9,Thor: The Dark World,Thor kämpar för att rädda nio riken från Mörkalverna.,Marvel Studios,2013,2013,6.8,False
-10,Captain America: The Winter Soldier,Steve Rogers avslöjar en konspiration inom S.H.I.E.L.D.,Marvel Studios,2014,2014,7.8,False
-11,Guardians of the Galaxy,En grupp udda outlaw-hjältar samlas i rymden.,Marvel Studios,2014,2014,8.0,False
-12,Guardians of the Galaxy Vol. 2,Gänget reser genom kosmos och möter Peters pappa.,Marvel Studios,2014,2017,7.6,False
-13,Avengers: Age of Ultron,Tony Stark skapar av misstag en AI som vill utplåna mänskligheten.,Marvel Studios,2015,2015,7.3,False
-14,Ant-Man,Tjuven Scott Lang får en dräkt som gör honom supersmå.,Marvel Studios,2015,2015,7.3,False
-15,Captain America: Civil War,Avengers splittras i två läger på grund av politisk kontroll.,Marvel Studios,2016,2016,7.8,False
-16,Black Widow,Natasha Romanoff ställs inför sitt mörka förflutna.,Marvel Studios,2016,2021,6.7,False
-17,Black Panther,T'Challa återvänder hem till Wakanda för att ta över tronen.,Marvel Studios,2016,2018,7.3,False
-18,Spider-Man: Homecoming,Peter Parker försöker balansera skolan och att vara superhjälte.,Marvel Studios,2016,2017,7.4,False
-19,Doctor Strange,En kirurg upptäcker den mystiska magins värld efter en olycka.,Marvel Studios,2016,2016,7.5,False
-20,Thor: Ragnarok,Thor måste rädda Asgård från sin syster Hela.,Marvel Studios,2017,2017,7.9,False
-21,Ant-Man and the Wasp,Scott Lang samarbetar med Hope van Dyne på nytt uppdrag.,Marvel Studios,2018,2018,7.0,False
-22,Avengers: Infinity War,Avengers kämpar för att stoppa Thanos från att samla alla stenar.,Marvel Studios,2018,2018,8.4,False
-23,Avengers: Endgame,De överlevande hjältarna försöker återställa universum.,Marvel Studios,2023,2019,8.4,False
-24,Spider-Man: Far From Home,Peter Parker åker på skolresa till Europa men blir indragen i strid.,Marvel Studios,2024,2019,7.4,False
-25,Shang-Chi and the Legend of the Ten Rings,Shang-Chi konfronterar sitt förflutna och sin faders organisation.,Marvel Studios,2024,2021,7.4,False
-26,Eternals,Ett gäng uråldriga utomjordingar skyddar jorden i tusentals år.,Marvel Studios,2024,2021,6.3,False
-27,Spider-Man: No Way Home,Multiverse öppnas när en zakl föregår snett för Peter Parker.,Marvel Studios,2024,2021,8.2,False
-28,Doctor Strange in the Multiverse of Madness,Doctor Strange reser igenom farliga parallella universum.,Marvel Studios,2024,2022,6.9,False
-29,Thor: Love and Thunder,Thor söker inre frid men dras in i strid mot Gorr the God Butcher.,Marvel Studios,2024,2022,6.2,False
-30,Black Panther: Wakanda Forever,Wakanda kämpar för att skydda sin nation efter leverans av kung T'Challa.,Marvel Studios,2025,2022,6.7,False
-31,Ant-Man and the Wasp: Quantumania,Familjen dras ner i Quantum Realm och möter Kang.,Marvel Studios,2026,2023,6.1,False
-32,Guardians of the Galaxy Vol. 3,Gänget ger sig ut på ett sista uppdrag för att rädda Rocket.,Marvel Studios,2026,2023,7.9,False
-33,The Marvels,Carol Danvers, Kamala Khan och Monica Rambeau byter plats med varandra.,Marvel Studios,2026,2023,5.5,False
+0,Captain America: The First Avenger,Steve Rogers blir Super Soldier under andra världskriget.,Marvel Studios,1942,2011,6.9,False
+1,Captain Marvel,Carol Danvers blir en av galaxens mäktigaste hjältar.,Marvel Studios,1995,2019,6.8,False
+2,Iron Man,Tony Stark bygger sin första dräkt och blir Iron Man.,Marvel Studios,2008,2008,7.9,False
+3,Iron Man 2,Tony Stark ställs inför försämrad hälsa och nya fiender.,Marvel Studios,2011,2010,6.9,False
+4,The Incredible Hulk,Bruce Banner söker ett botemedel mot sin förvandling.,Marvel Studios,2011,2008,6.6,False
+5,Thor,Den kaxiga gudomligheten Thor blir förvisad till jorden.,Marvel Studios,2011,2011,7.0,False
+6,The Avengers,Jordens mäktigaste hjältar samlas för att stoppa Loki.,Marvel Studios,2012,2012,8.0,False
+7,Iron Man 3,Tony Stark kämpar med PTSD och en ny fiende kallad Mandarin.,Marvel Studios,2012,2013,7.1,False
+8,Thor: The Dark World,Thor kämpar för att rädda nio riken från Mörkalverna.,Marvel Studios,2013,2013,6.8,False
+9,Captain America: The Winter Soldier,Steve Rogers avslöjar en konspiration inom S.H.I.E.L.D.,Marvel Studios,2014,2014,7.8,False
+10,Guardians of the Galaxy,En grupp udda outlaw-hjältar samlas i rymden.,Marvel Studios,2014,2014,8.0,False
+11,Guardians of the Galaxy Vol. 2,Gänget reser genom kosmos och möter Peters pappa.,Marvel Studios,2014,2017,7.6,False
+12,Avengers: Age of Ultron,Tony Stark skapar av misstag en AI som vill utplåna mänskligheten.,Marvel Studios,2015,2015,7.3,False
+13,Ant-Man,Tjuven Scott Lang får en dräkt som gör honom supersmå.,Marvel Studios,2015,2015,7.3,False
+14,Captain America: Civil War,Avengers splittras i två läger på grund av politisk kontroll.,Marvel Studios,2016,2016,7.8,False
+15,Black Widow,Natasha Romanoff ställs inför sitt mörka förflutna.,Marvel Studios,2016,2021,6.7,False
+16,Black Panther,T'Challa återvänder hem till Wakanda för att ta över tronen.,Marvel Studios,2016,2018,7.3,False
+17,Spider-Man: Homecoming,Peter Parker försöker balansera skolan och att vara superhjälte.,Marvel Studios,2016,2017,7.4,False
+18,Doctor Strange,En kirurg upptäcker den mystiska magins värld efter en olycka.,Marvel Studios,2016,2016,7.5,False
+19,Thor: Ragnarok,Thor måste rädda Asgård från sin syster Hela.,Marvel Studios,2017,2017,7.9,False
+20,Ant-Man and the Wasp,Scott Lang samarbetar med Hope van Dyne på nytt uppdrag.,Marvel Studios,2018,2018,7.0,False
+21,Avengers: Infinity War,Avengers kämpar för att stoppa Thanos från att samla alla stenar.,Marvel Studios,2018,2018,8.4,False
+22,Avengers: Endgame,De överlevande hjältarna försöker återställa universum.,Marvel Studios,2023,2019,8.4,False
+23,Spider-Man: Far From Home,Peter Parker åker på skolresa till Europa men blir indragen i strid.,Marvel Studios,2024,2019,7.4,False
+24,Shang-Chi and the Legend of the Ten Rings,Shang-Chi konfronterar sitt förflutna och sin faders organisation.,Marvel Studios,2024,2021,7.4,False
+25,Eternals,Ett gäng uråldriga utomjordingar skyddar jorden i tusentals år.,Marvel Studios,2024,2021,6.3,False
+26,Spider-Man: No Way Home,Multiverse öppnas när en zakl föregår snett för Peter Parker.,Marvel Studios,2024,2021,8.2,False
+27,Doctor Strange in the Multiverse of Madness,Doctor Strange reser igenom farliga parallella universum.,Marvel Studios,2024,2022,6.9,False
+28,Thor: Love and Thunder,Thor söker inre frid men dras in i strid mot Gorr the God Butcher.,Marvel Studios,2024,2022,6.2,False
+29,Black Panther: Wakanda Forever,Wakanda kämpar för att skydda sin nation efter leverans av kung T'Challa.,Marvel Studios,2025,2022,6.7,False
+30,Ant-Man and the Wasp: Quantumania,Familjen dras ner i Quantum Realm och möter Kang.,Marvel Studios,2026,2023,6.1,False
+31,Guardians of the Galaxy Vol. 3,Gänget ger sig ut på ett sista uppdrag för att rädda Rocket.,Marvel Studios,2026,2023,7.9,False

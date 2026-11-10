@@ -12,8 +12,6 @@ import subprocess
 from msvcrt import getwch
 
 
-
-
 def loadData(fileName):
     movies = []
 

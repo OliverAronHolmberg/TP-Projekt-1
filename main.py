@@ -14,9 +14,37 @@ from msvcrt import getwch
 import database
 import ui
 
-def mainLoop():
+
+def set_cursor_safe(visibility):
+    try:
+        curses.curs_set(visibility)
+    except curses.error:
+        pass
+
+
+def main(stdscr):
+    set_cursor_safe(0)
+
+    curses.start_color()
+    curses.init_pair(1, curses.COLOR_BLACK, curses.COLOR_WHITE)
+
     movies = database.loadData("Movies.csv")
-    ui.printList(movies)
+    currentRow = 0
+    ui.printList(movies, currentRow, stdscr)
+    while True:
+        key = stdscr.getch()
+
+        if key == curses.KEY_UP:
+            currentRow = max(0, currentRow - 1)
+        elif key == curses.KEY_DOWN:
+            currentRow = min(len(movies) - 1, currentRow + 1)
+            if currentRow > len(movies):
+                currentRow = len(movies)
+        elif key in (ord('q'), ord('Q')):
+            break
+
+        ui.printList(movies, currentRow, stdscr)
 
 
-mainLoop()
+if __name__ == "__main__":
+    curses.wrapper(main)
