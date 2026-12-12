@@ -26,7 +26,11 @@ def loadData(fileName):
                 chron_year = row['chron_year']
                 release_year = row['release_year']
                 score = float(row['score'])
-                status = row['status']
+                status = "Not seen"
+
+                if row['status'] == "True":
+                    status = "Seen"
+                
 
                 movies.append({
                     "id" : id,
@@ -42,4 +46,38 @@ def loadData(fileName):
         print(f"{fileName} failed to open")
 
     return movies
+
+def saveData(fileName, movies):
+    fieldNames = [
+        "id",
+        "title",
+        "desc",
+        "company",
+        "chron_year",
+        "release_year",
+        "score",
+        "status"
+    ]
+
+    with open(fileName, 'w', newline='', encoding='utf-8') as file:
+        writer = csv.DictWriter(file, fieldnames=fieldNames)
+        writer.writeheader()
+
+        for movie in movies:
+            status = movie['status']
+            if status in ("Seen", True, "True"):
+                status = "True"
+            else:
+                status = "False"
+
+            writer.writerow({
+                "id": movie['id'],
+                "title": movie['title'],
+                "desc": movie['desc'],
+                "company": movie['company'],
+                "chron_year": movie['chron_year'],
+                "release_year": movie['release_year'],
+                "score": movie['score'],
+                "status": status
+            })
 

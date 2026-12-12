@@ -15,7 +15,7 @@ import database
 import ui
 
 
-def set_cursor_safe(visibility):
+def setCursorSafe(visibility):
     try:
         curses.curs_set(visibility)
     except curses.error:
@@ -23,10 +23,14 @@ def set_cursor_safe(visibility):
 
 
 def main(stdscr):
-    set_cursor_safe(0)
+    setCursorSafe(0)
 
     curses.start_color()
     curses.init_pair(1, curses.COLOR_BLACK, curses.COLOR_WHITE)
+    curses.init_pair(2, curses.COLOR_CYAN, curses.COLOR_BLACK)
+    curses.init_pair(3, curses.COLOR_YELLOW, curses.COLOR_BLACK)
+    curses.init_pair(4, curses.COLOR_GREEN, curses.COLOR_BLACK)
+    curses.init_pair(5, curses.COLOR_RED, curses.COLOR_BLACK)
 
     movies = database.loadData("Movies.csv")
     currentRow = 0
@@ -35,15 +39,25 @@ def main(stdscr):
         key = stdscr.getch()
 
         if key == curses.KEY_UP:
-            currentRow = max(0, currentRow - 1)
+            if movies:
+                currentRow = max(0, currentRow - 1)
         elif key == curses.KEY_DOWN:
-            currentRow = min(len(movies) - 1, currentRow + 1)
-            if currentRow > len(movies):
-                currentRow = len(movies)
-        elif key == curses.KEY_ENTER:
-            ui.selectMovie(movies, currentRow, stdscr)
+            if movies:
+                currentRow = min(len(movies) - 1, currentRow + 1)
+        elif key in (curses.KEY_ENTER, 10, 13, ord('\n'), ord('\r')):
+            if movies:
+                ui.selectMovie(movies, currentRow, stdscr)
         elif key in (ord('q'), ord('Q')):
             break
+        elif key in (ord('e'), ord('E')):
+            if movies:
+                ui.editMovie(movies, currentRow, stdscr)
+        elif key in (ord('a'), ord('A')):
+            if ui.addMovie(movies, stdscr):
+                currentRow = len(movies) - 1
+        elif key in (ord('r'), ord('R')):
+            if movies and ui.removeMovie(movies, currentRow, stdscr):
+                currentRow = min(currentRow, len(movies) - 1) if movies else 0
 
         ui.printList(movies, currentRow, stdscr)
 
