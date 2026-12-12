@@ -7,25 +7,22 @@ __email__   = "oliveraron.holmberg@elev.ga.dbgy.se"
 '''
 
 import csv
-import curses
-import subprocess
-from msvcrt import getwch
 
 
 def loadData(fileName):
     movies = []
 
     try:
-        with open(fileName, 'r') as file:
+        with open(fileName, 'r', encoding='utf-8') as file:
             reader = csv.DictReader(file)
             for row in reader:
                 id = int(row['id'])
                 title = row['title']
                 desc = row['desc']
-                company = row['company']
+                studio = row['studio']
                 chron_year = row['chron_year']
                 release_year = row['release_year']
-                score = float(row['score'])
+                score = row['score']
                 status = "Not seen"
 
                 if row['status'] == "True":
@@ -36,7 +33,7 @@ def loadData(fileName):
                     "id" : id,
                     "title" : title,
                     "desc" : desc,
-                    "company" : company,
+                    "studio" : studio,
                     "chron_year" : chron_year,
                     "release_year" : release_year,
                     "score" : score,
@@ -52,7 +49,7 @@ def saveData(fileName, movies):
         "id",
         "title",
         "desc",
-        "company",
+        "studio",
         "chron_year",
         "release_year",
         "score",
@@ -74,7 +71,7 @@ def saveData(fileName, movies):
                 "id": movie['id'],
                 "title": movie['title'],
                 "desc": movie['desc'],
-                "company": movie['company'],
+                "studio": movie['studio'],
                 "chron_year": movie['chron_year'],
                 "release_year": movie['release_year'],
                 "score": movie['score'],
